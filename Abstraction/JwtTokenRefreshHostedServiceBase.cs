@@ -279,6 +279,9 @@ namespace Forge.Security.Jwt.Client.Storage.Browser.Abstraction
             return result;
         }
 
+        /// <summary>Releases the .NET object reference handed to the JavaScript side.</summary>
+        /// <param name="disposing">
+        ///   <c>true</c> from <see cref="Dispose()" />, <c>false</c> from the finalizer.</param>
         protected virtual void Dispose(bool disposing)
         {
             if (!_disposedValue)
@@ -289,6 +292,7 @@ namespace Forge.Security.Jwt.Client.Storage.Browser.Abstraction
             }
         }
 
+        /// <summary>Releases the resources of the service.</summary>
         public void Dispose()
         {
             Dispose(disposing: true);
